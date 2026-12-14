@@ -16,6 +16,8 @@
 3. 重启游戏 享受未和谐的立绘吧！
 
 # 更新日志![GitHub All Releases](https://img.shields.io/github/downloads/taofan233/azurlane_uncensored/total)
+26年12月10日大版本更新，废案补丁已更新，移除足柄立绘废案，因sd小人文件全部需要重绘，暂缓sd小人的更新
+
 25年12月27日新增莱莎琳·斯托特皮肤-「熬夜的炼金术士」立绘废案
 
 25年6月26日新增U-37皮肤-「公路维和组，出击！」立绘废案
